@@ -35,13 +35,13 @@ export default function Products() {
 
   const Product = ({ product }: { product: any }) => {
     return (
-      <div className="flex flex-col items-center bg-white text-gray-700 p-4 rounded shadow">
+      <div className="flex flex-col items-center bg-white text-gray-700 px-4 pt-4 mx-4 md:m-0 rounded shadow md:text-sm">
         <Image
           src={`/visuals/${product.name}.png`}
           alt="Missing file"
-          className="md:w-3/4"
+          className="md:w-3/4 max-h-64 w-auto object-contain"
           width={300}
-          height={300}
+          height={100}
         />
 
         <h5 className="my-3">
@@ -50,7 +50,7 @@ export default function Products() {
 
         <p className="text">{product.description}</p>
 
-        <button className="btn btn-white">
+        <button className="btn btn-white m-1">
           Precio: <b>{product.price.toString()} €</b>
         </button>
       </div>
@@ -75,6 +75,7 @@ export default function Products() {
         <>
           <div className="flex flex-col md:flex-row md:items-center mx-4 mb-4">
             <p className="text-left text-white p-2">Filtrar por categoría:</p>
+
             <select
               className="bg-white text-gray-700 p-2 rounded shadow md:w-1/4"
               value={filter}
@@ -88,7 +89,11 @@ export default function Products() {
               <option value="aceite">Aceite</option>
             </select>
           </div>
-          <div id="products" className="grid grid-cols-1 md:grid-cols-4 gap-4">
+
+          <div
+            id="products"
+            className="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-5 md:px-4 mb-4 gap-4"
+          >
             {displayProducts}
           </div>
         </>
