@@ -125,8 +125,30 @@ export default function Home() {
 
         <hr className="my-4 border-gray-500" />
 
+        <div className="flex flex-col md:flex-row gap-8 my-8">
+          <Image
+            src={imgVelas}
+            alt="Foto velas"
+            width={300}
+            height={300}
+            className="w-full m-0 md:max-w-64 md:rounded-md"
+          />
+
+          <div>
+            <h2>Nuestras velas</h2>
+            <div className="text m-4 md:font-xl">
+              Os presentamos 3 modelos de velas. Son fabricadas con cera y
+              moldeadas manualmente.
+              <br />
+              Son representaciones del belén de Navidad y de la Sagrada Familia.
+            </div>
+          </div>
+        </div>
+
+        <hr className="my-4 border-gray-500" />
+
         <button className="btn btn-white">
-          <Link href="/products">Ver los productos</Link>
+          <Link href="/products">Ir a la tienda</Link>
         </button>
       </div>
     </div>
