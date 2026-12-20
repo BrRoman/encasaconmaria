@@ -19,10 +19,11 @@ export default function About() {
           />
 
           <div className="text text-lg m-4">
-            Somos una pareja joven, católica, amantes de la naturaleza. Buscamos
-            hacer las cosas con amor y vivir honestamente del trabajo de
-            nuestras manos, multiplicando la creatividad que Dios ha puesto en
-            nosotros. Vivimos en Totana (Murcia), España.
+            Nos llamamos Nicolas y Lady. Somos una pareja católica, amantes de
+            la naturaleza. Buscamos hacer las cosas con amor y vivir
+            honestamente del trabajo de nuestras manos, multiplicando la
+            creatividad que Dios ha puesto en nosotros. Vivimos en Totana
+            (Murcia), España.
           </div>
 
           <div className="text text-lg m-4">
